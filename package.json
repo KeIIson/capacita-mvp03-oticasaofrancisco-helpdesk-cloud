@@ -1,0 +1,16 @@
+{
+  "name": "aws-helpdesk-api",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build:lambdas": "node scripts/build-lambdas.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/util-dynamodb": "^3.700.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
